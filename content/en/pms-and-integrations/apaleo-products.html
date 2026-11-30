@@ -1,0 +1,89 @@
+<h1>Set Up Products in Apaleo</h1>
+<p>When your hotel is connected to Apaleo, Brixa takes its products, such as breakfast, parking or a final cleaning fee, from your Apaleo services. This article shows how to set up services in Apaleo so guests see the right extras and prices in Brixa, and what your team checks after a booking.</p>
+
+<h2>Which rates count</h2>
+<p>Brixa quotes the rates you sell on Apaleo's booking engine channel (IBE). Rates sold only on the Direct channel, promo-code rates and corporate rates are not used. In this article, "every rate" means every rate you sell on IBE.</p>
+
+<h2>Set up each kind of service</h2>
+<table>
+  <thead>
+    <tr><th>What you want</th><th>Set it up in Apaleo as</th><th>What the guest sees in Brixa</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Included in the stay, for example breakfast in the price</td><td><strong>Included</strong> in every rate</td><td>An <strong>Included</strong> line on every option, with no amount. The guest cannot remove it.</td></tr>
+    <tr><td>A mandatory charge, for example a final cleaning fee</td><td><strong>Additional</strong>, with the same price in every rate</td><td>A required line the guest cannot remove. The room price and this line add up to Apaleo's price.</td></tr>
+    <tr><td>An optional paid extra, for example an airport transfer</td><td>A service sold on the IBE channel, with its default price, that is not part of every rate</td><td>An optional extra on every option, at the Apaleo price. The guest can take it or leave it.</td></tr>
+    <tr><td>An extra for some ages only, for example a children's breakfast</td><td>A service assigned to an age category (see below)</td><td>Offered only when the party includes someone of that age, and counted only for them.</td></tr>
+  </tbody>
+</table>
+<p>A service that is not sold on IBE and is not part of every rate is not brought into Brixa.</p>
+
+<h2>Setups to avoid</h2>
+<ul>
+  <li><strong>A service in only some rates.</strong> If it is also sold on IBE, Brixa offers it as an optional extra on every option, including the rate that already contains it, so a guest could pay for it twice. If it is not sold on IBE, Brixa does not offer it at all.</li>
+  <li><strong>The same service at different prices in different rates.</strong> Brixa keeps one price per product. If the service is in every rate at different prices, it shows as <strong>Inactive in PMS</strong> in Brixa and is not offered as a line. If it is in only some rates, Brixa uses the service's default price.</li>
+  <li><strong>A service in another currency.</strong> Keep each service in the hotel's currency. Brixa does not convert amounts, and the product sync warns you.</li>
+</ul>
+
+<h2>Products for some ages</h2>
+<ol>
+  <li>In Apaleo, create the age category, for example children from 0 to 11, and assign the service to it.</li>
+  <li>In Brixa, go to the hotel's <strong>PMS Integration</strong> section and sync <strong>Age Categories</strong> first, then <strong>Products</strong>. A service whose age category has not been synced yet is left out until you sync products again after the ages.</li>
+</ol>
+<p>The age sync only goes through when your Apaleo age categories cover every age with no gaps, every age group switched on in Brixa (adults, children, infants) has its category in Apaleo, and every Apaleo category matches an age group switched on in Brixa. Products for a youth group, a second group of older children or pets are not supported.</p>
+
+<h2>City tax</h2>
+<p>Set your city tax in Apaleo on top of the price, not included in the rate. Brixa does not bring it in or charge it: the total the guest pays through Brixa does not include it, so collect it at the hotel. If it is set as included in the rate, Brixa charges less by the amount of the tax and never collects it.</p>
+<p>To let guests know about it, create this product by hand on the hotel's Products page in Brixa:</p>
+<ul>
+  <li><strong>Product Name:</strong> City tax (paid at the hotel)</li>
+  <li><strong>Short Description:</strong> Paid at the hotel on arrival. Not included in the booking price.</li>
+  <li><strong>Charge Type:</strong> Included</li>
+  <li><strong>Required in Quote:</strong> on</li>
+  <li><strong>Price:</strong> 0</li>
+</ul>
+<p>Keep the charge type <strong>Included</strong> and the price at 0. A required product with a price that is not included would be charged by Brixa, and Apaleo adds its own city tax as well, so the guest would pay it twice.</p>
+
+<h2>Charges per room and per night</h2>
+<ul>
+  <li>A service charged on arrival or on departure counts once per room. Brixa shows it as <strong>One time per room</strong>: two rooms, two charges.</li>
+  <li>A service charged every night, and not per person, counts once per night for the whole booking, even when the booking has several rooms. If such a service is priced per room, for example a resort fee, Apaleo charges it in every room's reservation, so check those bookings in Apaleo.</li>
+</ul>
+
+<h2>When you change a price or a service</h2>
+<ol>
+  <li>Make the change in Apaleo.</li>
+  <li>In Brixa, sync again before you keep quoting: select <strong>Sync products</strong> on the hotel's Products page, or use the <strong>PMS Integration</strong> section (<strong>Sync all</strong>, or <strong>Sync</strong> on the row you changed, such as <strong>Products</strong> or <strong>Rate Plans</strong>).</li>
+  <li>Read the sync result and any warnings it lists.</li>
+</ol>
+<p>Until you sync, Brixa keeps quoting the previous price and service list. Syncing does not change quotes already sent or accepted.</p>
+
+<h2>What you can edit in Brixa</h2>
+<p>For a product that comes from Apaleo, the price, the charge type, the guest bands and whether it is required follow Apaleo: Brixa shows them as coming from your PMS, and you change them in Apaleo. Each sync also rewrites the name and description. You can still:</p>
+<ul>
+  <li>Change the quantity in a quote.</li>
+  <li>Switch <strong>Available</strong> off to stop offering an optional product. The sync leaves this switch as you set it. A service Apaleo adds to every booking still applies, because Apaleo charges it.</li>
+  <li>Upload product images. They are kept on later syncs.</li>
+</ul>
+<p>To offer a discount or a different amount, change it in Apaleo or create a product of your own in Brixa.</p>
+
+<h2>Products you create in Brixa</h2>
+<p>You can add your own products in Brixa next to the ones from Apaleo. Guests pay for them through Brixa, and Brixa adds them as a charge on the reservation's folio in Apaleo.</p>
+<ul>
+  <li>Do not recreate in Brixa a service that already exists in Apaleo under another name: you would have two products for the same thing, and a guest could be charged for both.</li>
+  <li>If a product you created has exactly the same name as an Apaleo service, the next product sync turns them into one product and Apaleo's settings, including the price, apply.</li>
+  <li>Adding these charges to the folio needs access to Apaleo folios. If your hotel connected Apaleo before this access was added, reconnect Apaleo once from Brixa; see <a href="connect-apaleo.html">Connect Apaleo</a>. Never use <strong>Disconnect app</strong> in Apaleo's own dashboard: it removes Brixa's access for your whole Apaleo account.</li>
+</ul>
+
+<h2>After a booking: what your team checks</h2>
+<ul>
+  <li><strong>Extras in the reservation.</strong> Extras the guest accepted are created inside the Apaleo reservation. An extra for only part of the party or the stay is added as a charge on the folio instead. If an extra is not booked as quoted, your team gets an alert for each one.</li>
+  <li><strong>Charges without a payment.</strong> Products created in Brixa, and an extra charged per night for only part of the stay, appear on the folio without a payment in Apaleo, although the guest already paid for them through Brixa. Do not charge the guest again; contact Brixa support if you are unsure how to record it.</li>
+  <li><strong>Free extras.</strong> An extra priced at 0 that the guest accepts is not added to Apaleo. Add it by hand if you want it on the reservation.</li>
+  <li><strong>Changes after confirmation.</strong> If an extra is removed or changed after the booking is confirmed, Brixa does not change Apaleo. Your team gets an email and an alert; correct the reservation in Apaleo.</li>
+  <li><strong>Cancellations.</strong> When a reservation is cancelled, the charges Brixa added, and any prepayment, stay in Apaleo. Handle them there as your cancellation policy requires.</li>
+  <li><strong>Several rooms.</strong> Each room's reservation gets its own extras: per-person extras for the guests in that room, one-time extras once per room, children's extras only in rooms with children. An extra that cannot be split evenly goes in full to the first room; move it in Apaleo if you prefer.</li>
+  <li><strong>One for the whole group.</strong> If a guest wants a single item for several rooms, such as one airport transfer, change the quantity in the quote before it goes out, because one-time extras count once per room.</li>
+  <li><strong>Included lines on the quote.</strong> On the quote page, an included service can show its Apaleo value under <strong>Total amount to charge</strong> next to <strong>Included</strong>. It is not charged.</li>
+</ul>
+<p>For how the connection works overall, see <a href="connect-apaleo.html">Connect Apaleo</a> and <a href="sync-behavior.html">What Syncs Between Brixa and Your PMS</a>. For product settings in Brixa, see <a href="../hotel-setup/rooms-products-and-amenities.html">Rooms, Products, and Amenities</a>.</p>

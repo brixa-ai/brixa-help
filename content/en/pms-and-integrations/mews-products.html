@@ -1,0 +1,73 @@
+<h1>Set Up Products in Mews</h1>
+<p>When your hotel is connected to Mews, Brixa takes its products, such as breakfast, parking or city tax, from your Mews products. This article shows how to set up products in Mews so guests see the right extras and prices in Brixa, and what your team checks after a booking.</p>
+
+<h2>Set up each kind of product</h2>
+<p>In Mews, whether a product goes on every reservation is set with product rules. Brixa follows only rules that have no condition.</p>
+<table>
+  <thead>
+    <tr><th>What you want</th><th>Set it up in Mews as</th><th>What the guest sees in Brixa</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Included in the stay, for example breakfast in the price</td><td>A product with a rule that has no condition and a price of 0</td><td>An <strong>Included</strong> line on every option, with no amount. The guest cannot remove it.</td></tr>
+    <tr><td>A mandatory charge, for example city tax</td><td>A product with a rule that has no condition and a price above 0</td><td>A required line on every option, at the Mews price. The guest cannot remove it.</td></tr>
+    <tr><td>An optional paid extra, for example an airport transfer</td><td>An active product that no rule adds to reservations</td><td>An optional extra on every option, at the Mews price. The guest can take it or leave it.</td></tr>
+  </tbody>
+</table>
+<p>Mews adds mandatory products, such as city tax, to the reservation itself.</p>
+
+<h2>Setups to avoid</h2>
+<ul>
+  <li><strong>Rules with a condition</strong>, for example by rate, rate group, room category or segment. Brixa ignores the condition and offers the product as an optional extra on every option. If a rate already includes it, such as a rate with breakfast, a guest could pay for it twice.</li>
+  <li><strong>Different prices per rate.</strong> Plan one price per product, the same for every rate.</li>
+  <li><strong>A product in another currency.</strong> Keep each product in the hotel's currency. Brixa does not convert amounts, and the product sync warns you.</li>
+</ul>
+<p>Mews has no setting that limits a product to certain ages. If you use different prices by age for a product, check with Brixa support before you rely on it in quotes.</p>
+
+<h2>Products in another Mews service</h2>
+<p>Products that belong to a separate Mews service, for example a Parking service, are brought into Brixa and offered to guests. Mews can refuse to add them to the reservation; when that happens your team gets an alert, so add the product by hand in Mews.</p>
+
+<h2>Charges per room and per night</h2>
+<ul>
+  <li>A product charged once counts once per room. Brixa shows it as <strong>One time per room</strong>: two rooms, two charges.</li>
+  <li>A product charged per night, and not per person, counts once per night for the whole booking, even when the booking has several rooms. Check the quantity before the quote goes out.</li>
+</ul>
+
+<h2>When you change a price or a product</h2>
+<ol>
+  <li>Make the change in Mews.</li>
+  <li>In Brixa, sync again before you keep quoting: select <strong>Sync products</strong> on the hotel's Products page, or use the <strong>PMS Integration</strong> section (<strong>Sync all</strong>, or <strong>Sync</strong> on the <strong>Products</strong> row).</li>
+  <li>Read the sync result and any warnings it lists.</li>
+</ol>
+<p>New products, products you switch off in Mews and changes to which products are mandatory reach Brixa only when you sync. Syncing does not change quotes already sent or accepted.</p>
+
+<h2>What you can edit in Brixa</h2>
+<p>For a product that comes from Mews, the price, the charge type, the guest bands and whether it is required follow Mews: Brixa shows them as coming from your PMS, and you change them in Mews. Each sync also rewrites the name and description. You can still:</p>
+<ul>
+  <li>Change the quantity in a quote.</li>
+  <li>Switch <strong>Available</strong> off to stop offering an optional product. The sync leaves this switch as you set it. A product Mews adds to every booking still applies, because Mews charges it.</li>
+  <li>Upload product images. They are kept on later syncs.</li>
+</ul>
+<p>To offer a discount or a different amount, change it in Mews or create a product of your own in Brixa.</p>
+
+<h2>Products you create in Brixa</h2>
+<p>You can add your own products in Brixa next to the ones from Mews. Guests pay for them through Brixa, and Brixa adds them to the reservation's bill in Mews as a separate charge. For that, set up Mews once:</p>
+<ul>
+  <li>Create an additional service for these charges, for example one called Extras, with no price of its own on the service. If the service has a price, Mews adds it to every charge.</li>
+  <li>Make sure a single tax rate applies to the charge: the product's own, or the only one your hotel uses. If you are unsure, check with Brixa support.</li>
+</ul>
+<p>Without this setup, these charges are not added to Mews and your team gets an alert. The same applies to an extra that does not match a Mews product exactly.</p>
+<ul>
+  <li>Do not recreate in Brixa a product that already exists in Mews under another name: you would have two products for the same thing, and a guest could be charged for both.</li>
+  <li>If a product you created has exactly the same name as a Mews product, the next product sync turns them into one product and Mews's settings, including the price, apply.</li>
+</ul>
+
+<h2>After a booking: what your team checks</h2>
+<ul>
+  <li><strong>Extras on the bill.</strong> Extras the guest accepted are added to the reservation's bill in Mews once the reservation is confirmed. If an extra cannot be added, your team gets an alert for each one.</li>
+  <li><strong>Free extras.</strong> An extra priced at 0 that the guest accepts is not added to Mews. Add it by hand if you want it on the reservation.</li>
+  <li><strong>Changes after confirmation.</strong> If an extra is removed or changed after the booking is confirmed, Brixa does not change Mews. Your team gets an email and an alert; correct the bill in Mews.</li>
+  <li><strong>Cancellations.</strong> When a reservation is cancelled, the charges Brixa added stay in Mews. Handle them there as your cancellation policy requires.</li>
+  <li><strong>Several rooms.</strong> Each room's bill gets its own extras: per-person extras for the guests in that room, one-time extras once per room, children's extras only in rooms with children. An extra that cannot be split evenly goes in full to the first room; move it in Mews if you prefer.</li>
+  <li><strong>One for the whole group.</strong> If a guest wants a single item for several rooms, such as one airport transfer, change the quantity in the quote before it goes out, because one-time extras count once per room.</li>
+</ul>
+<p>For how the connection works overall, see <a href="pms-connection-setup.html">Connecting Your PMS</a> and <a href="sync-behavior.html">What Syncs Between Brixa and Your PMS</a>. For product settings in Brixa, see <a href="../hotel-setup/rooms-products-and-amenities.html">Rooms, Products, and Amenities</a>.</p>
