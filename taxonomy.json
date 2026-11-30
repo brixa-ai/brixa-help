@@ -121,6 +121,9 @@
         "connect-apaleo",
         "connect-cloudbeds",
         "sync-behavior",
+        "apaleo-products",
+        "mews-products",
+        "cloudbeds-products",
         "integration-errors-and-recovery"
       ]
     },
