@@ -1,0 +1,82 @@
+<h1>Set Up Products in Cloudbeds</h1>
+<p>When your hotel is connected to Cloudbeds, Brixa takes its extras from your Cloudbeds add-ons and prices packages the way Cloudbeds does. This article shows how to set up add-ons, packages, taxes and fees in Cloudbeds so guests see the right extras and prices in Brixa, and what your team checks after a booking.</p>
+
+<h2>Before you start: reconnect once</h2>
+<p>Products need three Cloudbeds permissions on top of the ones you approved to connect: reading items, adding items to reservations, and reading add-ons. If your hotel connected Cloudbeds before product sync was available, the product sync fails with a message that asks you to reconnect. Until you do, rate plans with an included add-on are not offered and accepted add-ons are not added to the folio. Reconnect once from the hotel's <strong>PMS Integration</strong> section; see <a href="connect-cloudbeds.html">Connect Cloudbeds</a>.</p>
+
+<h2>What Brixa takes from Cloudbeds</h2>
+<ul>
+  <li><strong>Add-ons</strong> become optional extras on every option of a quote, when they meet the rules below.</li>
+  <li><strong>Packages</strong>, meaning rate plans with an add-on included in the price, are quoted at the same price Cloudbeds charges. The add-on does not appear as a separate line.</li>
+  <li><strong>Taxes and fees</strong> are never products. They are part of the room price shown to the guest. This includes a city tax set up as a tax in Cloudbeds.</li>
+</ul>
+<p>An item that no add-on sells is not brought into Brixa.</p>
+
+<h2>Set up add-ons sold as extras</h2>
+<ul>
+  <li>Make the add-on active, with the same price for every room type, every date and every day of the week. An add-on whose price changes by room type, season or weekend, or that has a day of the week without a price, is not brought in, and the product sync names it in its warnings.</li>
+  <li>Choose how it is charged. Per night, per guest and per guest per night are kept as they are. Per accommodation, per reservation and by quantity count once per room. An add-on charged per accommodation per night, or with no charge type, is not brought in.</li>
+  <li>For add-ons charged per guest, decide about children. If the add-on does not charge children, Brixa offers it for adults only and counts only the adults. If it charges children the same as adults, it counts everyone. An add-on with a different child or infant price, or that does not say whether it charges children, is not brought in.</li>
+  <li>Taxes on the item that Cloudbeds adds on top of the price are added to the add-on's price in Brixa, as on the Cloudbeds folio. For example, an add-on at 80 with a 13% tax shows as 90.40. An item with a fixed-amount tax is not brought in.</li>
+</ul>
+
+<h2>Set up packages</h2>
+<p>Attach the add-on to the rate plan as included in the price. A package can be in only some of your rate plans. Brixa quotes the plan at the same price as the Cloudbeds folio, with no separate line for the add-on.</p>
+<p>Brixa does not offer a package for a stay when:</p>
+<ul>
+  <li>The add-on's price dates, or its minimum or maximum nights, do not cover the stay. Keep the add-on's price dates covering every period you sell.</li>
+  <li>The included add-on costs more than the rate plan.</li>
+  <li>A tax on the add-on's item is also applied to fees. Use a tax on that item that does not apply to fees. Room-only rate plans are not affected.</li>
+</ul>
+<p>Your other rate plans are still offered as usual.</p>
+
+<h2>Setups to avoid</h2>
+<ul>
+  <li><strong>An add-on that is both included in a package and sold on its own.</strong> Brixa offers it as an optional extra on every option, including the package that already contains it, so a guest could pay for it twice. Brixa does not warn you about this.</li>
+  <li><strong>A tiered city tax.</strong> Rates that carry it are not available in Brixa.</li>
+  <li><strong>A fixed fee per reservation, when you sell several rooms in one booking.</strong> Brixa cannot create these bookings. Your team gets an alert; create the booking in Cloudbeds and tell the guest the correct amount.</li>
+</ul>
+<p>Also check each add-on's setting for what happens when a reservation is cancelled. If the charge is kept, a cancelled reservation with a package keeps the add-on line and shows a balance; if it is voided, the line is cancelled. Choose what suits your hotel.</p>
+
+<h2>When you change something in Cloudbeds</h2>
+<p>Sync again in Brixa before you keep quoting. What to sync depends on what you changed:</p>
+<table>
+  <thead>
+    <tr><th>You changed</th><th>Sync in Brixa</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>An add-on or its item's price, add-ons switched on or off, add-ons included in a rate plan, taxes on an item</td><td><strong>Sync products</strong> on the hotel's Products page, or <strong>Sync</strong> on the <strong>Products</strong> row of the PMS Integration section</td></tr>
+    <tr><td>Rate plans</td><td><strong>Sync</strong> on the <strong>Rate Plans</strong> row of the PMS Integration section</td></tr>
+    <tr><td>The hotel's taxes and fees</td><td><strong>Sync all</strong> in the PMS Integration section</td></tr>
+  </tbody>
+</table>
+<p>Until you sync, Brixa keeps quoting with the previous setup, and the guest could see a different price from the one Cloudbeds records. After the sync, the next quote uses the new price. Syncing does not change quotes already sent or accepted.</p>
+
+<h2>What you can edit in Brixa</h2>
+<p>For a product that comes from Cloudbeds, the price, the charge type, the guest bands and whether it is required follow Cloudbeds: Brixa shows them as coming from your PMS, and you change them in Cloudbeds. Each sync also rewrites the name and description. You can still:</p>
+<ul>
+  <li>Change the quantity in a quote.</li>
+  <li>Switch <strong>Available</strong> off to stop offering an add-on. The sync leaves this switch as you set it.</li>
+  <li>Upload product images. They are kept on later syncs.</li>
+</ul>
+<p>To offer a discount or a different amount, change it in Cloudbeds or create a product of your own in Brixa.</p>
+
+<h2>Products you create in Brixa</h2>
+<p>You can add your own products in Brixa next to your add-ons. Guests pay for them through Brixa. Once the reservation is confirmed, Brixa adds each one to the Cloudbeds folio as a single line for the accepted total, without a separate tax line.</p>
+<ul>
+  <li>Do not recreate in Brixa an add-on that already exists in Cloudbeds under another name: you would have two products for the same thing, and a guest could be charged for both.</li>
+  <li>If a product you created has exactly the same name as a Cloudbeds add-on, the next product sync turns them into one product and the Cloudbeds settings, including the price, apply.</li>
+</ul>
+
+<h2>After a booking: what your team checks</h2>
+<ul>
+  <li><strong>Extras on the folio.</strong> Extras the guest accepted are added to the Cloudbeds folio once the reservation is confirmed, never while it is in <strong>Confirmation Pending</strong>. An add-on is added as its item with the agreed quantity, and Cloudbeds adds the item's tax as a separate line. Sometimes it appears instead as a single line for the accepted total, without a separate tax line. The total matches what the guest paid.</li>
+  <li><strong>Alerts.</strong> Your team gets an alert for each extra that does not reach the folio. If an alert says an extra may not have been added, check the folio and add it by hand only if it is not there.</li>
+  <li><strong>Free extras.</strong> An extra priced at 0 that the guest accepts is not added to Cloudbeds. Add it by hand if you want it on the reservation.</li>
+  <li><strong>Changes after confirmation.</strong> If an extra is removed or changed after the booking is confirmed, Brixa does not change Cloudbeds. Your team gets an email and an alert; correct the folio in Cloudbeds.</li>
+  <li><strong>Cancellations.</strong> When a reservation is cancelled, the charges Brixa added stay in Cloudbeds. Handle them there as your cancellation policy requires.</li>
+  <li><strong>Several rooms.</strong> Cloudbeds keeps all the rooms in one reservation. Each part of an extra goes to its own room: per-person extras for the guests in that room, one-time extras once per room. An extra that cannot be split evenly goes in full to the first room. If the rooms could not be matched when the booking was made, no extras are added and your team gets an alert for each one; add them by hand to the right room.</li>
+  <li><strong>Several rooms of the same type with different numbers of guests</strong>, for example three adults in two identical rooms, are quoted but not booked automatically. Your team gets an alert right away; create the booking in Cloudbeds and let the guest know.</li>
+  <li><strong>One for the whole group.</strong> If a guest wants a single item for several rooms, such as one airport transfer, change the quantity in the quote before it goes out, because one-time extras count once per room.</li>
+</ul>
+<p>For how the connection works overall, see <a href="connect-cloudbeds.html">Connect Cloudbeds</a> and <a href="sync-behavior.html">What Syncs Between Brixa and Your PMS</a>. For product settings in Brixa, see <a href="../hotel-setup/rooms-products-and-amenities.html">Rooms, Products, and Amenities</a>.</p>
