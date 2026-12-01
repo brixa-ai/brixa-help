@@ -19,8 +19,13 @@
 <li><strong>Description.</strong> If your PMS has a description for the room type, Brixa imports it.</li>
 <li><strong>Photos.</strong> Brixa imports the room type's photos from your PMS when it provides them. Apaleo does not, so with Apaleo you upload room type and hotel photos in Brixa; see <a href="connect-apaleo.html">Connect Apaleo</a>.</li>
 </ul>
-<p><strong>Hotel photos.</strong> With Mews and Cloudbeds, pressing <strong>Sync</strong> on <strong>Hotel Images</strong> adds your hotel photos from the PMS to the ones already in Brixa; nothing in Brixa is replaced or removed. Apaleo does not provide hotel photos.</p>
+<p><strong>Hotel photos.</strong> With Mews, Cloudbeds and Pxsol, pressing <strong>Sync</strong> on <strong>Hotel Images</strong> adds your hotel photos from the PMS to the ones already in Brixa; nothing in Brixa is replaced or removed. Apaleo does not provide hotel photos.</p>
 <p>None of this changes anything in your PMS — it only fills in details on the Brixa side. If a room type was synced before this existed and is missing a bed arrangement, description, or photos, the next sync fills in whatever is still empty. Anything you already entered or edited by hand is left exactly as you set it.</p>
+
+<h2>Where do my hotel's currency, time zone and address come from?</h2>
+<p>With a PMS that provides them, Pxsol for example, from your PMS. Brixa takes the hotel's currency, time zone, description and address from the PMS when you connect it, and again each time you press <strong>Sync</strong> on <strong>Hotel Details</strong> in the hotel's PMS Integration section. Unlike the details above, these follow your PMS: if you change one of them in Brixa, the next sync puts back what your PMS says, so change it in your PMS and sync again. A detail your PMS leaves empty keeps the value you entered in Brixa. Your hotel's name in Brixa is never changed.</p>
+<p>The currency matters most: quotes are shown in the hotel's currency, and your PMS prices in its own, so the two must be the same. Prices of products you entered in Brixa are not converted when the currency changes; check them after the first sync.</p>
+<p>If the row reads <strong>Not supported by your PMS</strong>, your PMS does not provide these details and you set them in the hotel's settings in Brixa.</p>
 
 <h2>Do quotes reflect my real availability?</h2>
 <p>Yes. Quote options are based on what your PMS shows as available for the requested dates, and they refresh when the guest changes dates or party size. If a quote offers a room your PMS says is sold out, or misses one that is open, check your PMS first and then tell Brixa's team.</p>
