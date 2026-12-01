@@ -1,0 +1,4 @@
+- [ ] **2026-12-01 — `feat/pms-payment-gateway` (brixa-help #25; Hotel Details sync and Pxsol hotel photos)**
+  - **What changed:** "What Syncs Between Brixa and Your PMS" gains the section "Where do my hotel's currency, time zone and address come from?" (the Hotel Details row: taken from the PMS at connect and on each sync, to be changed in the PMS, name never changed, "Not supported by your PMS" when the PMS has none) and names Pxsol among the PMSs with hotel photos. "Connect Pxsol" lists hotel details and hotel photos under "What syncs".
+  - **Order:** live together with, or before, the Clock-FE build that shows the Hotel Details row (Clock-FE #753). Nothing links to a new page, so either order is safe.
+  - **Done when:** both articles show the new text on the published help site (verify the Pages deploy).
