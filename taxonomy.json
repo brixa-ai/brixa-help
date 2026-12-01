@@ -122,6 +122,9 @@
         "connect-cloudbeds",
         "connect-pxsol",
         "sync-behavior",
+        "apaleo-products",
+        "mews-products",
+        "cloudbeds-products",
         "integration-errors-and-recovery"
       ]
     },
