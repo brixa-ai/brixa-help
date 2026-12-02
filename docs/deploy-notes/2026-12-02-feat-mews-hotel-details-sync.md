@@ -1,0 +1,4 @@
+- [ ] **2026-12-02 — `feat/mews-hotel-details-sync` (Hotel Details sync for Mews)**
+  - **What changed:** "What Syncs Between Brixa and Your PMS", section "Where do my hotel's currency, time zone and address come from?": Mews is named next to Pxsol as a PMS that provides these details, the description reads as taken only when the PMS has one, and one sentence says what comes from Mews (currency, time zone, address) and what stays as entered in Brixa (the description, and the state or province when Mews holds none).
+  - **Order:** live together with, or after, the brixa-pms release of the same branch. Before it, a Mews hotel still reads "Not supported by your PMS" on the Hotel Details row.
+  - **Done when:** the article shows the new text on the published help site (verify the Pages deploy).
