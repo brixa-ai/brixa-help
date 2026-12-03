@@ -1,0 +1,52 @@
+<h1>Set Up Products in Pxsol</h1>
+<p>When your hotel is connected to Pxsol, Brixa takes its extras from the optional extras you sell in Pxsol and adds the ones a guest accepts to the Pxsol reservation. This article shows how to set up those extras in Pxsol so guests see the right extras and prices in Brixa, and what your team checks after a booking.</p>
+
+<h2>What Brixa takes from Pxsol</h2>
+<ul>
+  <li><strong>Optional extras</strong>, the promotions you offer in Pxsol as an optional add-on to a stay, become optional extras on every option of a quote, when they meet the rules below.</li>
+  <li><strong>Discounts, packages, vouchers and announcements</strong> are never products.</li>
+  <li><strong>Taxes and fees</strong> are never products. They are part of the room price shown to the guest.</li>
+</ul>
+
+<h2>Set up extras in Pxsol</h2>
+<ul>
+  <li>Charge the extra <strong>per person per night</strong>. Extras charged per stay, per night, per person or per room are not brought in yet.</li>
+  <li>Enter the price with taxes included.</li>
+  <li>Offer it with every room and every rate plan, for any stay date and without a promo code. An extra limited to some rooms, rate plans or stay dates, or one that needs a promo code, is not brought in.</li>
+  <li>Keep it switched on and inside its booking dates. An extra that is switched off, or whose booking dates have not started or have ended, is not offered in Brixa.</li>
+</ul>
+<p>When an extra is not brought in, the product sync names it and says why in its warnings.</p>
+
+<h2>Bring the extras into Brixa</h2>
+<p>Select <strong>Sync products</strong> on the hotel's Products page, or <strong>Sync</strong> on the <strong>Products</strong> row of the PMS Integration section. Sync again each time you add an extra, change its price or switch it on or off in Pxsol. Until you sync, Brixa keeps quoting with the previous setup. Syncing does not change quotes already sent or accepted.</p>
+
+<h2>What you can edit in Brixa</h2>
+<p>For a product that comes from Pxsol, the price and the charge type follow Pxsol: Brixa shows them as coming from your PMS, and you change them in Pxsol. Each sync also rewrites the name and description. You can still:</p>
+<ul>
+  <li>Switch <strong>Available</strong> off to stop offering an extra. The sync leaves this switch as you set it.</li>
+  <li>Upload product images. They are kept on later syncs.</li>
+  <li>Change the quantity in a quote. Read the next section first: only an extra for every guest and every night is added to the Pxsol reservation.</li>
+</ul>
+
+<h2>How an accepted extra reaches Pxsol</h2>
+<p>When a guest accepts a quote, Brixa places the pending reservation in Pxsol with the accepted extras in it, so the reservation's total in Pxsol includes them. The guest then completes Pxsol's secure payment page for that reservation.</p>
+<ul>
+  <li>Pxsol charges an extra for every guest and every night of the reservation. With several rooms in one booking, that means the guests of all the rooms.</li>
+  <li>An extra for only some of the guests or some of the nights cannot be added to a Pxsol reservation. Brixa leaves it out, your team gets an alert that names it, and the hotel charges it.</li>
+  <li>Extras cannot be added to a Pxsol reservation after it is created. If an extra is added or changed in the quote later, your team gets an alert; add it in Pxsol or charge it at the hotel.</li>
+</ul>
+
+<h2>Products you create in Brixa</h2>
+<p>You can add your own products in Brixa next to your Pxsol extras. They are shown and totalled in the quote, but they are not added to the Pxsol reservation, so its total in Pxsol does not include them. Your team gets an alert for each one after the booking; charge it at the hotel.</p>
+<ul>
+  <li>Do not recreate in Brixa an extra that already exists in Pxsol under another name: you would have two products for the same thing, and a guest could be offered both.</li>
+  <li>If a product you created has exactly the same name as a Pxsol extra, the next product sync turns them into one product and the Pxsol settings, including the price, apply.</li>
+</ul>
+
+<h2>After a booking: what your team checks</h2>
+<ul>
+  <li><strong>Extras in the reservation.</strong> The extras Brixa added are part of the Pxsol reservation, each with the amount Pxsol calculated, and of its total.</li>
+  <li><strong>Alerts.</strong> Your team gets an alert for each accepted extra that is not in the Pxsol reservation, or that Pxsol recorded with a different amount from the quote. Check the reservation and settle the difference with the guest.</li>
+  <li><strong>An extra Pxsol does not accept.</strong> If Pxsol refuses an extra when the reservation is created, Brixa places the reservation without extras so the room is still held, and your team gets an alert right away.</li>
+</ul>
+<p>For how the connection works overall, see <a href="connect-pxsol.html">Connect Pxsol</a> and <a href="sync-behavior.html">What Syncs Between Brixa and Your PMS</a>. For product settings in Brixa, see <a href="../hotel-setup/rooms-products-and-amenities.html">Rooms, Products, and Amenities</a>.</p>
