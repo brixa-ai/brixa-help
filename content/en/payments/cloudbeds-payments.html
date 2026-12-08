@@ -2,7 +2,7 @@
 <p>If your hotel uses Cloudbeds Payments, Brixa can send guests a payment link that opens Cloudbeds' own secure payment page. The payment is recorded on the guest's reservation in Cloudbeds.</p>
 
 <h2>Who can use it</h2>
-<p>Properties that use Cloudbeds Payments to process payments and have payment links (pay-by-link) available in Cloudbeds. Brixa must be connected to your Cloudbeds property; see <a href="../pms-and-integrations/connect-cloudbeds.html">Connect Cloudbeds</a>.</p>
+<p>Properties that use Cloudbeds Payments to process payments and have payment links (pay-by-link) available in Cloudbeds. Brixa must be connected to your Cloudbeds property, with <strong>Manage reservations</strong> switched on in the <strong>PMS Integration</strong> section: a payment link needs a reservation in Cloudbeds. See <a href="../pms-and-integrations/connect-cloudbeds.html">Connect Cloudbeds</a>.</p>
 
 <h2>Turn it on</h2>
 <ol>
@@ -14,16 +14,17 @@
 
 <h2>What guests see</h2>
 <p>The payment link in Brixa's message opens Cloudbeds' own secure payment page, where the guest pays. Brixa never sees or stores card details. A payment link stays valid for a limited time, up to 30 days and never longer than the quote itself.</p>
+<p>Links Brixa creates do not appear in the reservation's <strong>Sent Pay by Link</strong> tab in Cloudbeds. The payment itself appears on the reservation once the guest has paid.</p>
 
 <h2>After the guest pays</h2>
-<p>Brixa marks the booking as paid and the reservation is confirmed. It can take a few minutes after the guest pays until Brixa shows the payment.</p>
+<p>Brixa marks the booking as paid and the reservation is confirmed. The payment usually shows in Brixa within a few minutes. If the amount paid does not match the quote, Brixa does not confirm the booking and asks you to review the payment (the conversation shows <strong>Needs review</strong>).</p>
 <p>We recommend switching on this setting in your Cloudbeds property: <strong>Automatically change the status to Confirmed if any payment is added</strong>.</p>
 
-<h2>Rates that only ask for a card guarantee</h2>
-<p>For rates that ask only for a card guarantee, with no payment at booking, Brixa sends no payment link with this gateway. You collect the card guarantee yourself, and the quote says so. See <a href="payment-at-booking.html">Ask Guests to Pay or Leave a Card at Booking</a>.</p>
+<h2>Card guarantees</h2>
+<p>For policies set to <strong>Card as a guarantee (nothing charged now)</strong>, Brixa sends no payment link with this gateway. You collect the card guarantee yourself, and the quote says so. See <a href="payment-at-booking.html">Ask Guests to Pay or Leave a Card at Booking</a>.</p>
 
 <h2>If the quote total changes</h2>
-<p>When the total changes after a payment link was sent, the guest gets a new link for the new amount. The earlier link should not be used.</p>
+<p>When the quote total changes after a link was sent, Brixa replaces the link with one for the new amount and shows a <strong>Payment link re-issued</strong> alert on the conversation. Forward the new link if the guest is waiting for it. If the guest still pays the earlier amount, the payment is recorded in Cloudbeds and Brixa asks you to review it instead of confirming the booking.</p>
 
 <h2>Refunds</h2>
 <p>Refunds are made in Cloudbeds, not in Brixa.</p>

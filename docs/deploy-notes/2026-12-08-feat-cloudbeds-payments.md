@@ -1,0 +1,4 @@
+- [ ] **2026-12-08 — `feat/cloudbeds-payments` (Cloudbeds Payments)**
+  - **What changed:** new article "Collect Payments with Cloudbeds Payments", added to the Payments category after Apaleo Pay; "Ask Guests to Pay or Leave a Card at Booking" and "Connect Cloudbeds" now mention Cloudbeds Payments.
+  - **Order — HOLD: do not merge to main (the help site publishes on the merge) until all three hold:** (a) every repository of the Cloudbeds Payments wave is in production (brixa-pms, brixa-payments, clock-be, clock-fe); (b) the `read:payment` permission is ticked on the Brixa app in Cloudbeds, otherwise the article's "disconnect and connect again" advice cannot work; (c) Cloudbeds has confirmed go-live for Brixa's use of Cloudbeds Payments.
+  - **Done when:** a hotel on Cloudbeds Payments can follow the article's steps end to end and sees **Cloudbeds** under Payment gateway.
