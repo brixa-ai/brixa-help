@@ -106,6 +106,7 @@
       "articleOrder": [
         "connect-stripe",
         "apaleo-pay",
+        "cloudbeds-payments",
         "payment-at-booking",
         "what-guests-are-told-about-your-cancellation-policy",
         "payments-at-check-in"
