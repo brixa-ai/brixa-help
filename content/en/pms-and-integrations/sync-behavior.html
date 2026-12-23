@@ -9,7 +9,7 @@
 <li>Edits or cancels a reservation it did not create — see below for what it does with its own</li>
 <li>Blocks inventory or changes restrictions</li>
 </ul>
-<p>The only things Brixa ever creates in your PMS are a new reservation from an accepted quote and, on that reservation, the extras the guest accepted — and only if you have enabled that. See <a href="apaleo-products.html">Set Up Products in Apaleo</a>, <a href="mews-products.html">Set Up Products in Mews</a> or <a href="cloudbeds-products.html">Set Up Products in Cloudbeds</a>. One exception: with some PMSs, Cloudbeds for example, syncing cancellation policies creates test reservations that Brixa cancels immediately. They appear as cancelled reservations named Brixa Policy-Check and never hold a room for a guest. See <a href="connect-cloudbeds.html">Connect Cloudbeds</a>.</p>
+<p>The only things Brixa ever creates in your PMS are a new reservation from an accepted quote and, on that reservation, the extras the guest accepted — and only if you have enabled that. See <a href="apaleo-products.html">Set Up Products in Apaleo</a>, <a href="mews-products.html">Set Up Products in Mews</a>, <a href="cloudbeds-products.html">Set Up Products in Cloudbeds</a> or <a href="pxsol-products.html">Set Up Products in Pxsol</a>. One exception: with some PMSs, Cloudbeds for example, syncing cancellation policies creates test reservations that Brixa cancels immediately. They appear as cancelled reservations named Brixa Policy-Check and never hold a room for a guest. See <a href="connect-cloudbeds.html">Connect Cloudbeds</a>.</p>
 <p>Brixa changes a reservation it created in two cases. When the guest asks for it through Brixa: a cancellation the guest requests in the conversation cancels, in your PMS, the hold or booking Brixa created for that quote, once your PMS allows it. And when a quote expires without its guarantee: the hold Brixa created for that quote ends a few minutes after the expiry — released by your PMS or cancelled by Brixa — and the room goes back on sale (see <a href="../quotes-and-offers/quote-statuses.html">Quote Statuses Explained</a>). If your PMS refuses a change, your team gets an alert and nothing is changed. A booking the guest made elsewhere and looked up in Brixa by booking number is never cancelled by Brixa, neither at expiry nor on the guest's request: your team gets an alert and cancels it where it was made. Cancelling a quote yourself from the quote page does not touch your PMS, so cancel the reservation there as well.</p>
 
 <h2>What does Brixa fill in when it syncs my room types?</h2>
@@ -19,8 +19,21 @@
 <li><strong>Description.</strong> If your PMS has a description for the room type, Brixa imports it.</li>
 <li><strong>Photos.</strong> Brixa imports the room type's photos from your PMS when it provides them. Apaleo does not, so with Apaleo you upload room type and hotel photos in Brixa; see <a href="connect-apaleo.html">Connect Apaleo</a>.</li>
 </ul>
-<p><strong>Hotel photos.</strong> With Mews and Cloudbeds, pressing <strong>Sync</strong> on <strong>Hotel Images</strong> adds your hotel photos from the PMS to the ones already in Brixa; nothing in Brixa is replaced or removed. Apaleo does not provide hotel photos.</p>
+<p><strong>Hotel photos.</strong> With Mews, Cloudbeds and Pxsol, pressing <strong>Sync</strong> on <strong>Hotel Images</strong> adds your hotel photos from the PMS to the ones already in Brixa; nothing in Brixa is replaced or removed. Apaleo does not provide hotel photos.</p>
 <p>None of this changes anything in your PMS — it only fills in details on the Brixa side. If a room type was synced before this existed and is missing a bed arrangement, description, or photos, the next sync fills in whatever is still empty. Anything you already entered or edited by hand is left exactly as you set it.</p>
+
+<h2>Where do my hotel's currency, time zone and address come from?</h2>
+<p>From your PMS. Brixa takes the hotel's currency, time zone and address from the PMS, and its description when the PMS has one, when you connect it, and again each time you press <strong>Sync</strong> on <strong>Hotel Details</strong> in the hotel's PMS Integration section. Unlike the details above, these follow your PMS: if you change one of them in Brixa, the next sync puts back what your PMS says, so change it in your PMS and sync again. A detail your PMS leaves empty keeps the value you entered in Brixa. Your hotel's name in Brixa is never changed.</p>
+<p>The currency matters most: quotes are shown in the hotel's currency, and your PMS prices in its own, so the two must be the same. Prices of products you entered in Brixa are not converted when the currency changes; check them after the first sync.</p>
+<p>What each PMS provides:</p>
+<ul>
+  <li><strong>Mews:</strong> currency, time zone and address. The description stays as you entered it in Brixa, and so does the state or province when Mews holds none for your hotel.</li>
+  <li><strong>Apaleo:</strong> currency, time zone, description and address. The state or province and the map location stay as you entered them in Brixa.</li>
+  <li><strong>Cloudbeds:</strong> currency, time zone, description and address, with the state or province and the map location.</li>
+  <li><strong>Pxsol:</strong> currency, time zone, description and address, with the state or province and the map location.</li>
+</ul>
+<p>Before the first sync, check these details in your PMS, the time zone and the description above all: what your PMS says replaces what you wrote in Brixa.</p>
+<p>If the row reads <strong>Not supported by your PMS</strong>, your PMS does not provide these details and you set them in the hotel's settings in Brixa.</p>
 
 <h2>Do quotes reflect my real availability?</h2>
 <p>Yes. Quote options are based on what your PMS shows as available for the requested dates, and they refresh when the guest changes dates or party size. If a quote offers a room your PMS says is sold out, or misses one that is open, check your PMS first and then tell Brixa's team.</p>

@@ -106,6 +106,7 @@
       "articleOrder": [
         "connect-stripe",
         "apaleo-pay",
+        "cloudbeds-payments",
         "payment-at-booking",
         "what-guests-are-told-about-your-cancellation-policy",
         "payments-at-check-in"
@@ -120,10 +121,12 @@
         "pms-connection-setup",
         "connect-apaleo",
         "connect-cloudbeds",
+        "connect-pxsol",
         "sync-behavior",
         "apaleo-products",
         "mews-products",
         "cloudbeds-products",
+        "pxsol-products",
         "integration-errors-and-recovery"
       ]
     },

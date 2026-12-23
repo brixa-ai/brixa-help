@@ -1,0 +1,4 @@
+- [ ] **2026-12-02 — `feat/cloudbeds-apaleo-hotel-details-sync` (Hotel Details sync for Apaleo and Cloudbeds)**
+  - **What changed:** "What Syncs Between Brixa and Your PMS", section "Where do my hotel's currency, time zone and address come from?": the answer is now "from your PMS" for every PMS, with a list of what Mews, Apaleo, Cloudbeds and Pxsol each provide and a line asking to check the details in the PMS before the first sync. "Connect Cloudbeds" lists hotel details under "What syncs". "Connect Apaleo" gains the section "Hotel details".
+  - **Order:** live together with, or after, the brixa-pms release of the same branch. Before it, an Apaleo or Cloudbeds hotel still reads "Not supported by your PMS" on the Hotel Details row.
+  - **Done when:** the three articles show the new text on the published help site (verify the Pages deploy).

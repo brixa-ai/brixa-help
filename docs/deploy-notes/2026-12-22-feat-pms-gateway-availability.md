@@ -1,0 +1,4 @@
+- [ ] **2026-12-22 — `feat/pms-gateway-availability` (who sees Apaleo Pay; Pxsol payment methods)**
+  - **What changed:** "Collect Payments with Apaleo Pay" says who sees it (hotels on Apaleo or with no PMS); "Connect Pxsol" says that Pxsol's payment page needs a payment method turned on in Pxsol, and what to do when Payments says the PMS is not offering its page.
+  - **Order — do not merge to main (the help site publishes on the merge) before the same branch of clock-fe and brixa-pms is in production,** and not before the Pxsol articles themselves are published.
+  - **Done when:** both statements match what Payments Settings shows for an Apaleo hotel, a Pxsol hotel and a hotel with no PMS.
